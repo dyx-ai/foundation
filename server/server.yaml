@@ -1,0 +1,22 @@
+# 0: Send only, 1: Receive only, 2: Full duplex, 3: Full duplex with auth
+WorkMode: 2 # 可接收，可发送
+Auth: 0 # 身份认证开关，配合trans-agent使用，0是关闭认证
+Interface: mlx5_2 # 使用的RDMA网卡
+LocalMgmtPort: 18500 # 本地指令监听端口
+RemoteLinkPort: 18505 # 建链监听端口
+MEMBLOCK :  # 内存池配置
+  - size : 0.1
+    num : 30
+  - size : 3
+    num : 5
+  - size : 10
+    num : 2
+Gidx: 3 # RDMA网卡使用地址index，需保证Gid同网段
+IbPort: 1
+MTU: 4096 # 1024 or 4096
+BlockSize: 64M
+
+SavePath: /data  #模型保存路径
+LogPath: /var/log/trans/trans-core.log  #trans-core日志路径
+NoUserInPath: 1 # 文件保存时不添加用户目录， 设置0，用户可以增加相对路径
+ParallelWrite: 0

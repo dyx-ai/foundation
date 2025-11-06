@@ -1,0 +1,14 @@
+#local_url  : /ai-model/push_req
+#local_port : 18888
+notify_url : http://10.208.63.11:8888/api/v1/transcore/notify
+# auth_url   : https://api.floo.test.tech.vnet.tv/web/user/auth
+# token_key : ZnQ0ZGI5NjQ0MDQwY2I4MjMxY2Y3ZmI3MjdhN2ZmMjNhODViOTg1ZGE0NTBjMGM4NDA5NzYxMjdjOWMwYWRmZTBlZjlhNGY3ZTg4Y2U3YTE1ODVkZDU5Y2Y3OGYwZWE1NzUzNWQ2YjFjZDc0NGMxZWU2MmQ3MjY1NzJmNTE0MzI=
+# notify_one_url: https://api.floo.test.tech.vnet.tv/web/push_notify_one
+# log_path: /var/log/trans/trans_agent.log
+# pem: MC4CAQAwBQYDK2VwBCIEICRvEUteI12DeScpAcL+NeQRQkkMgPLP8GKUdQYpDSsY
+# auth: 0
+
+local_url  : /ai-model/push_req # 监听域名
+local_port : 18888              # 监听端口
+log_path: /var/log/trans/trans-agent.log # 日志
+auth: 0  # 是否启动身份证功能
